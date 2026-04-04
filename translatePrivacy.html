@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Travel Translate</title>
+  <style>
+    :root {
+      --accent: #5E5CE6;
+      --text: #1c1c1e;
+      --secondary: #6e6e73;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --border: #e5e5ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f5f5f7;
+        --secondary: #98989d;
+        --bg: #000000;
+        --card: #1c1c1e;
+        --border: #2c2c2e;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 60px 24px 48px;
+      text-align: center;
+    }
+    header .icon {
+      font-size: 56px;
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+    header h1 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 16px;
+      opacity: 0.85;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 16px;
+      border: 1px solid var(--border);
+    }
+    .card h2 {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card h2 .emoji { font-style: normal; font-size: 20px; }
+    .card p {
+      font-size: 15px;
+      color: var(--secondary);
+    }
+    .badge {
+      display: inline-block;
+      background: #34c759;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    .summary-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 32px;
+    }
+    .summary-box p {
+      font-size: 15px;
+      color: var(--secondary);
+    }
+    .summary-box strong {
+      color: var(--text);
+    }
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 13px;
+      color: var(--secondary);
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    h2.section-title {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--secondary);
+      margin: 32px 0 12px;
+    }
+
+    /* Language toggle */
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .lang-toggle button {
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.4);
+      border-radius: 20px;
+      padding: 6px 18px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .lang-toggle button.active,
+    .lang-toggle button:hover {
+      background: rgba(255,255,255,0.35);
+    }
+    [lang="zh"] { display: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="icon">🌍</div>
+  <h1 class="en">Privacy Policy</h1>
+  <h1 class="zh" style="display:none">隐私政策</h1>
+  <p class="en">Travel Translate &nbsp;·&nbsp; Effective: April 4, 2026</p>
+  <p class="zh" style="display:none">我来翻译 &nbsp;·&nbsp; 生效日期：2026年4月4日</p>
+  <div class="lang-toggle">
+    <button onclick="setLang('en')" id="btn-en" class="active">English</button>
+    <button onclick="setLang('zh')" id="btn-zh">中文</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- TL;DR -->
+  <div class="summary-box">
+    <p class="en"><strong>The short version:</strong> Travel Translate processes translations <strong>on your device</strong>. We do not collect personal data for our own use. The app displays ads via Google AdMob, which may collect certain device information as described below.</p>
+    <p class="zh" style="display:none"><strong>简而言之：</strong>我来翻译的翻译处理均在<strong>您的设备上</strong>完成。我们不会为自身目的收集个人数据。应用通过 Google AdMob 展示广告，AdMob 可能会收集某些设备信息，详情见下文。</p>
+  </div>
+
+  <span class="badge en">Updated for AdMob</span>
+  <span class="badge zh" style="display:none">已更新（含 AdMob）</span>
+
+  <!-- 1. Data Collection -->
+  <h2 class="section-title en">Data & Permissions</h2>
+  <h2 class="section-title zh" style="display:none">数据与权限</h2>
+
+  <div class="card">
+    <h2><span class="emoji">🔒</span> <span class="en">No Data Collection</span><span class="zh" style="display:none">不收集数据</span></h2>
+    <p class="en">Travel Translate does not collect, store, or transmit any personal data to external servers. All translation, OCR, and speech recognition are performed entirely on your device using Apple's native frameworks.</p>
+    <p class="zh" style="display:none">我来翻译不会收集、存储或向外部服务器传输任何个人数据。所有翻译、文字识别和语音识别均完全在您的设备上使用苹果原生框架进行处理。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">📷</span> <span class="en">Camera Access</span><span class="zh" style="display:none">相机权限</span></h2>
+    <p class="en">Camera access is used solely to capture images containing text for translation. Images are processed locally and immediately discarded after text recognition. No photos are saved to your library without explicit action, and no image data is transmitted off your device.</p>
+    <p class="zh" style="display:none">相机权限仅用于拍摄包含文字的图片以进行翻译。图片在本地处理，文字识别完成后立即丢弃。未经您明确操作，不会将照片保存到相册，也不会将任何图片数据传输到设备之外。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🎙️</span> <span class="en">Microphone & Speech Recognition</span><span class="zh" style="display:none">麦克风与语音识别</span></h2>
+    <p class="en">Microphone access is used only during active voice or conversation translation sessions. Speech is recognized on-device via Apple's Speech framework. Audio is never recorded, stored, or transmitted to any server.</p>
+    <p class="zh" style="display:none">麦克风权限仅在语音翻译或对话翻译会话期间使用。语音通过苹果 Speech 框架在设备本地识别。音频数据从不被录制、存储或发送至任何服务器。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🖼️</span> <span class="en">Photo Library Access</span><span class="zh" style="display:none">相册权限</span></h2>
+    <p class="en">Photo library access is requested only when you choose to select an image for translation. Selected images are processed locally and never uploaded or shared externally.</p>
+    <p class="zh" style="display:none">仅当您选择从相册选取图片进行翻译时，才会请求相册权限。所选图片仅在本地处理，不会上传或对外共享。</p>
+  </div>
+
+  <!-- 2. Local Storage -->
+  <h2 class="section-title en">Local Storage</h2>
+  <h2 class="section-title zh" style="display:none">本地存储</h2>
+
+  <div class="card">
+    <h2><span class="emoji">📋</span> <span class="en">Translation History</span><span class="zh" style="display:none">翻译历史</span></h2>
+    <p class="en">Translation history is stored locally on your device using iOS UserDefaults. This data never leaves your device. You can view, favorite, or permanently delete all history at any time from the History tab.</p>
+    <p class="zh" style="display:none">翻译历史使用 iOS UserDefaults 存储在您的设备本地。这些数据不会离开您的设备。您可以随时在"历史"标签页中查看、收藏或永久删除所有记录。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">⚙️</span> <span class="en">App Settings</span><span class="zh" style="display:none">应用设置</span></h2>
+    <p class="en">Preferences such as language selection, speech speed, and UI language are stored locally via UserDefaults and remain entirely on your device.</p>
+    <p class="zh" style="display:none">语言选择、语音速度、界面语言等偏好设置通过 UserDefaults 存储在设备本地，不会离开您的设备。</p>
+  </div>
+
+  <!-- 3. Third-Party -->
+  <h2 class="section-title en">Third-Party Services</h2>
+  <h2 class="section-title zh" style="display:none">第三方服务</h2>
+
+  <div class="card">
+    <h2><span class="emoji">📢</span> <span class="en">Google AdMob Advertising</span><span class="zh" style="display:none">Google AdMob 广告</span></h2>
+    <p class="en">Travel Translate uses Google AdMob to display advertisements. AdMob is provided by Google LLC and may collect and use certain data to serve personalized or non-personalized ads. This data may include:</p>
+    <p class="zh" style="display:none">我来翻译使用 Google AdMob 展示广告。AdMob 由 Google LLC 提供，可能会收集和使用某些数据来投放个性化或非个性化广告。这些数据可能包括：</p>
+    <p class="en" style="margin-top:8px">• Device identifiers (such as advertising ID)<br>• IP address<br>• General location (derived from IP address)<br>• App usage and interaction data with ads<br>• Device information (model, OS version, screen size)</p>
+    <p class="zh" style="display:none; margin-top:8px">• 设备标识符（如广告 ID）<br>• IP 地址<br>• 大致位置（基于 IP 地址推断）<br>• 应用使用情况及广告交互数据<br>• 设备信息（型号、操作系统版本、屏幕尺寸）</p>
+    <p class="en" style="margin-top:8px">Google may use cookies or similar technologies to serve ads. You can opt out of personalized advertising by adjusting your device settings under <strong>Settings > Privacy & Security > Apple Advertising</strong>, or by visiting <a href="https://www.google.com/settings/ads" style="color:var(--accent)">Google's Ad Settings</a>. For more information, please review <a href="https://policies.google.com/privacy" style="color:var(--accent)">Google's Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" style="color:var(--accent)">how Google uses data from apps that use their services</a>.</p>
+    <p class="zh" style="display:none; margin-top:8px">Google 可能使用 Cookie 或类似技术来投放广告。您可以通过设备设置中的<strong>设置 > 隐私与安全 > Apple 广告</strong>关闭个性化广告，或访问 <a href="https://www.google.com/settings/ads" style="color:var(--accent)">Google 广告设置</a>进行调整。更多信息请参阅 <a href="https://policies.google.com/privacy" style="color:var(--accent)">Google 隐私政策</a>及 <a href="https://support.google.com/admob/answer/6128543" style="color:var(--accent)">Google 如何使用合作应用中的数据</a>。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="emoji">🍎</span> <span class="en">Apple Frameworks</span><span class="zh" style="display:none">苹果原生框架</span></h2>
+    <p class="en">For core functionality, the app relies on Apple's first-party frameworks: Translation, Vision, Speech, AVFoundation, NaturalLanguage, and SwiftUI. These frameworks operate under Apple's own privacy policies and do not share data with us.</p>
+    <p class="zh" style="display:none">核心功能方面，本应用使用苹果官方框架：Translation、Vision、Speech、AVFoundation、NaturalLanguage 和 SwiftUI。这些框架遵循苹果自己的隐私政策，不会向我们共享任何数据。</p>
+  </div>
+
+  <!-- 4. Children -->
+  <h2 class="section-title en">Children's Privacy</h2>
+  <h2 class="section-title zh" style="display:none">儿童隐私</h2>
+
+  <div class="card">
+    <h2><span class="emoji">👧</span> <span class="en">Safe for All Ages</span><span class="zh" style="display:none">适合所有年龄</span></h2>
+    <p class="en">Travel Translate does not knowingly collect personal information from children under 13. The app does not require account creation or login. Ads displayed via Google AdMob are subject to Google's policies; we recommend parents review <a href="https://policies.google.com/technologies/ads" style="color:var(--accent)">Google's advertising policies</a> for details on how ads are served.</p>
+    <p class="zh" style="display:none">我来翻译不会故意收集13岁以下儿童的个人信息。应用无需创建账户或登录。通过 Google AdMob 展示的广告受 Google 政策约束，建议家长查阅 <a href="https://policies.google.com/technologies/ads" style="color:var(--accent)">Google 广告政策</a>了解广告投放详情。</p>
+  </div>
+
+  <!-- 5. Changes -->
+  <h2 class="section-title en">Policy Updates</h2>
+  <h2 class="section-title zh" style="display:none">政策更新</h2>
+
+  <div class="card">
+    <h2><span class="emoji">📄</span> <span class="en">Changes to This Policy</span><span class="zh" style="display:none">政策变更</span></h2>
+    <p class="en">If we update this privacy policy, the new version will be posted at the same URL and the effective date will be updated. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    <p class="zh" style="display:none">如果我们更新本隐私政策，新版本将发布在同一URL，并更新生效日期。在变更后继续使用本应用即表示您接受更新后的政策。</p>
+  </div>
+
+  <!-- 6. Contact -->
+  <h2 class="section-title en">Contact</h2>
+  <h2 class="section-title zh" style="display:none">联系我们</h2>
+
+  <div class="card">
+    <h2><span class="emoji">✉️</span> <span class="en">Questions?</span><span class="zh" style="display:none">有问题？</span></h2>
+    <p class="en">If you have any questions about this privacy policy, please contact us through the App Store review or support page.</p>
+    <p class="zh" style="display:none">如对本隐私政策有任何疑问，请通过 App Store 评论或支持页面联系我们。</p>
+  </div>
+
+</main>
+
+<footer>
+  <p class="en">© 2025 Travel Translate. All rights reserved.</p>
+  <p class="zh" style="display:none">© 2025 我来翻译。保留所有权利。</p>
+  <p style="margin-top:6px">
+    <span class="en">Translation is powered by Apple's on-device frameworks. Ads are served by Google AdMob.</span>
+    <span class="zh" style="display:none">翻译功能由苹果设备端框架提供支持，广告由 Google AdMob 提供。</span>
+  </p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.en').forEach(el => el.style.display = lang === 'en' ? '' : 'none');
+    document.querySelectorAll('.zh').forEach(el => el.style.display = lang === 'zh' ? '' : 'none');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+  }
+</script>
+
+</body>
+</html>
